@@ -1,0 +1,16 @@
+{
+  "name": "@hollow-march/artifacts",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./src/artifact.mjs",
+    "./parts": "./src/parts.mjs"
+  },
+  "scripts": {
+    "test": "node test/catalogue.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
