@@ -41,7 +41,7 @@ Rolls lean to the low end of each band, so the top of a band is rare.
 
 A perk adds ranks to one of the six attributes. Ranks from artifacts are the only ranks that pass the 9,999 cap. A bearer may equip 3 artifacts. Together they add at most 9,999 to any one attribute, so a fully kitted bearer reaches 19,998, the rank of the deepest descent foes.
 
-Assumed until Gabriel says otherwise: a bought artifact follows the same rules as a found one.
+Decided by Gabriel on 17 December 2026: a bought artifact follows the same rules as a found one, including ranks past the cap.
 
 ## Effects
 
@@ -64,6 +64,8 @@ Each visible effect reaches its bearer, the bearer's partners or the whole party
 
 ## Shop
 
+Decided by Gabriel on 17 December 2026: the catalogue totals 1,000,000 artifacts. Prices in USD are set later. The shop is in the game, reached from the Sill Yard. Armour, upgrades and weapons join it later.
+
 Direct purchase only. The shop lists named artifacts with a fixed price. The buyer sees the artifact, its look and its perks before paying, and receives exactly that artifact. This keeps the shop clear of loot box law (Belgium, the Netherlands) and of the odds disclosure rules on Steam, Xbox, Apple and Google. Payment runs through each platform's own store (Steam Microtransactions, the Xbox store). No payment code lives in this repo.
 
 ## Repos
@@ -74,4 +76,7 @@ Direct purchase only. The shop lists named artifacts with a fixed price. The buy
 | art kit (later) | handmade models and textures, in Git LFS |
 | shop and catalogue service (later) | listings and prices, and entitlement checks against each store |
 
-The game vendors this package under `packages/artifacts/` and the 3D world game does the same, so both read the same million artifacts.
+
+## Where the code lives
+
+The catalogue is in `site/fight/catalogue/` so the site publishes it with the game. `tools/gallery/test-catalogue.mjs` walks all million artifacts. The same files are kept in the HOLLOW-MARCH-ARTIFACTS repo for the 3D world game, once that repo exists.
